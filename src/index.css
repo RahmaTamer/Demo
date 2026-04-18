@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Quicksand:wght@300..700&display=swap');
+
+:root {
+
+  --main-color:#275C45 ;
+  --secondry-color:#5DAE7B;
+  --bg-color:#F5F5F5;
+  --gray-color:#636363;
+}
+
+body{
+  background-color: var(--bg-color) !important;
+  font-family: "Quicksand", sans-serif  !important;
+}
